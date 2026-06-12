@@ -1,0 +1,5 @@
+Flask
+supabase
+bcrypt
+python-dotenv
+httpx
